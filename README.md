@@ -31,7 +31,7 @@ Ensure you have **Node.js** installed on your machine. You can download it from 
 1.  Open your terminal or command prompt.
 2.  Navigate to the project directory:
     ```bash
-    cd OJT-doc
+    cd InternSync
     ```
 3.  Install the required dependencies:
     ```bash
